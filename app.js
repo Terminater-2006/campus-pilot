@@ -127,6 +127,12 @@ const INTENTS = [
     ],
     terms: ["bus", "buses", "transport", "route"],
     answer: () => "Campus buses run from the main gate every 15 minutes between 7:00 and 22:00.\n\nThe route map and live bus positions are in the Transport section of the portal. E-buses serve the north campus after 18:00."
+  },
+  {
+    id: "fallback",
+    patterns: [],
+    terms: [],
+    answer: () => "I didn't catch that. I'm a demo assistant with a fixed set of answers, so I can help with admissions, fees, exams, the library, timetable, attendance, placements, hostel and campus contacts.\n\nTry one of the suggested questions, or rephrase your question."
   }
 ];
 
