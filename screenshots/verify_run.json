@@ -1,0 +1,142 @@
+{
+  "desktop": {
+    "name": "desktop",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "metrics": {
+      "viewport": [
+        1280,
+        900
+      ],
+      "scrollWidth": 1280,
+      "overflowX": false,
+      "headerBottom": 97,
+      "composerTop": 779,
+      "lastBubbleBottom": 234,
+      "fonts": {
+        "sans": true,
+        "serif": false
+      }
+    },
+    "errors": [],
+    "checks": {
+      "fallback_unknown": {
+        "lastBot": "I didn't catch that. I'm a demo assistant with a fixed set of answers, so I can help with admissions, fees, exams, the library, timetable, attendance, placement",
+        "metrics": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "headerBottom": 97,
+          "composerTop": 781,
+          "lastBubbleBottom": 458,
+          "fonts": {
+            "sans": true,
+            "serif": false
+          }
+        }
+      },
+      "fees_followup": {
+        "lastBot": "Tuition is ₹1,85,000 per year for B.Tech, ₹2,40,000 for MBA, ₹1,60,000 for MCA and ₹1,95,000 for M.Tech.\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam",
+        "metrics": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "headerBottom": 97,
+          "composerTop": 781,
+          "lastBubbleBottom": 742,
+          "fonts": {
+            "sans": true,
+            "serif": false
+          }
+        }
+      },
+      "fuzzy_fees": {
+        "lastBot": "Tuition is ₹1,85,000 per year for B.Tech, ₹2,40,000 for MBA, ₹1,60,000 for MCA and ₹1,95,000 for M.Tech.\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam",
+        "metrics": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "headerBottom": 97,
+          "composerTop": 781,
+          "lastBubbleBottom": 742,
+          "fonts": {
+            "sans": true,
+            "serif": false
+          }
+        }
+      },
+      "thanks": {
+        "lastBot": "You're welcome. Ask me anything about admissions, fees, exams, the library, placements or campus life.",
+        "metrics": {
+          "viewport": [
+            1280,
+            900
+          ],
+          "scrollWidth": 1280,
+          "overflowX": false,
+          "headerBottom": 97,
+          "composerTop": 781,
+          "lastBubbleBottom": 742,
+          "fonts": {
+            "sans": true,
+            "serif": false
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "name": "mobile",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "metrics": {
+      "viewport": [
+        390,
+        844
+      ],
+      "scrollWidth": 390,
+      "overflowX": false,
+      "headerBottom": 64,
+      "composerTop": 731,
+      "lastBubbleBottom": 280,
+      "fonts": {
+        "sans": true,
+        "serif": false
+      }
+    },
+    "errors": [],
+    "checks": {
+      "library_chip": {
+        "lastBot": "The library is open from 8:00 to 20:00 on weekdays and 9:00 to 17:00 on Saturdays; it closes on Sundays and holidays.\n\nBring your student ID card to borrow. The",
+        "metrics": {
+          "viewport": [
+            390,
+            844
+          ],
+          "scrollWidth": 390,
+          "overflowX": false,
+          "headerBottom": 64,
+          "composerTop": 732,
+          "lastBubbleBottom": 635,
+          "fonts": {
+            "sans": true,
+            "serif": false
+          }
+        }
+      }
+    }
+  }
+}

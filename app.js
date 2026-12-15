@@ -279,7 +279,7 @@ async function drain() {
     typing.remove();
     const result = classify(text, lastIntent);
     lastIntent = result.id;
-    addMessage(INTENT_BY_ID[result.id].answer(result.program), "bot");
+    addMessage(INTENT_BY_ID[result.id].answer({ program: result.program }), "bot");
   }
   busy = false;
 }

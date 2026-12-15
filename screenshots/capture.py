@@ -2,20 +2,25 @@ import json
 import pathlib
 from playwright.sync_api import sync_playwright
 
-URL = "https://terminater-2006.github.io/campus-pilot/"
+URL = "https://terminater-2006.github.io/campus-pilot/?v=3"
 OUT = pathlib.Path(r"C:/Users/ADITYA MANCHARE/Assignment1-Chatbot/screenshots")
 OUT.mkdir(parents=True, exist_ok=True)
 
 errors = []
 
 def wait_ready(page, timeout=5000):
+    before = page.locator(".message.bot .bubble").count()
     page.wait_for_function(
-        """() => {
-          const typing = document.querySelectorAll('.typing-bubble');
-          if (typing.length) return false;
-          const bots = document.querySelectorAll('.message.bot .bubble');
-          return bots.length > 0 && bots[bots.length - 1].innerText.trim().length > 0;
-        }""",
+        "(n) => { const t = document.querySelectorAll('.typing-bubble'); if (t.length) return false; const b = document.querySelectorAll('.message.bot .bubble'); return b.length > n && b[b.length - 1].innerText.trim().length > 0; }",
+        arg=before,
+        timeout=timeout,
+    )
+    page.wait_for_timeout(200)
+
+
+def wait_any(page, timeout=5000):
+    page.wait_for_function(
+        "() => { const b = document.querySelectorAll('.message.bot .bubble'); return b.length > 0 && b[b.length - 1].innerText.trim().length > 0; }",
         timeout=timeout,
     )
     page.wait_for_timeout(200)
@@ -40,10 +45,14 @@ def conversation(page):
         }))""",
     )
 
-def new_chat(page):
-    page.goto(URL, wait_until="networkidle")
-    page.evaluate("document.fonts.ready")
-    wait_ready(page)
+def new_chat(page, initial=False):
+    if initial:
+        page.goto(URL, wait_until="networkidle")
+        page.evaluate("document.fonts.ready")
+        wait_any(page)
+    else:
+        page.get_by_role("button", name="New chat", exact=True).click()
+        wait_any(page)
 
 with sync_playwright() as p:
     browser = p.chromium.launch(
@@ -55,7 +64,7 @@ with sync_playwright() as p:
     page.on("console", lambda msg: errors.append(f"console {msg.type}: {msg.text}") if msg.type == "error" else None)
     page.on("pageerror", lambda exc: errors.append(f"pageerror: {exc}"))
 
-    new_chat(page)
+    new_chat(page, initial=True)
     page.wait_for_timeout(600)
     page.screenshot(path=str(OUT / "01-welcome.png"), full_page=False)
 
@@ -85,7 +94,7 @@ with sync_playwright() as p:
     mobile = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
     mpage = mobile.new_page()
     mpage.goto(URL, wait_until="networkidle")
-    wait_ready(mpage)
+    wait_any(mpage)
     mpage.get_by_role("button", name="Library", exact=True).click()
     wait_ready(mpage)
     mpage.screenshot(path=str(OUT / "06-mobile-library.png"), full_page=False)
