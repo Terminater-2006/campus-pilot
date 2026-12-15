@@ -1,11 +1,11 @@
 {
-  "url": "https://terminater-2006.github.io/campus-pilot/?v=3",
+  "url": "https://terminater-2006.github.io/campus-pilot/?v=4",
   "desktop_conversations": {
-    "admissions": "Admission needs Class 12 with Physics, Chemistry and Mathematics, and at least 60% aggregate, or 50% for reserved categories.\n\nApply online from 1 Dec 2026 to 31 Jan 2027. The institute entrance test is on 10 Jan 2027, and results follow within a week.",
+    "admissions": "Admission for B.Tech needs Class 12 with Physics, Chemistry and Mathematics, and at least 60% aggregate, or 50% for reserved categories.\n\nApply online from 1 Dec 2026 to 31 Jan 2027. The institute entrance test is on 10 Jan 2027, and results follow within a week.",
     "fees": [
       "Hello! I'm Campus Pilot, the demo assistant for Greenwood Institute of Technology.\n\nI can help with admissions, fees, exams, the library, timetable, attendance, placements, hostel and campus contacts. What would you like to know?",
-      "Tuition is ₹1,85,000 per year for B.Tech, ₹2,40,000 for MBA, ₹1,60,000 for MCA and ₹1,95,000 for M.Tech.\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam fees.\n\nA merit scholarship covers 25% of tuition for 85%+ in Class 12; need-based waivers go through the finance office.",
-      "Tuition is ₹1,85,000 per year for B.Tech, ₹2,40,000 for MBA, ₹1,60,000 for MCA and ₹1,95,000 for M.Tech.\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam fees.\n\nA merit scholarship covers 25% of tuition for 85%+ in Class 12; need-based waivers go through the finance office."
+      "Tuition for MBA is ₹2,40,000 per year (₹4,80,000 for the two-year programme).\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam fees.\n\nA merit scholarship covers 25% of tuition for 85%+ in Class 12; need-based waivers go through the finance office.",
+      "Tuition for M.Tech is ₹1,95,000 per year (₹3,90,000 for the two-year course).\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam fees.\n\nA merit scholarship covers 25% of tuition for 85%+ in Class 12; need-based waivers go through the finance office."
     ],
     "exams": "Mid-semester examinations run from 14 to 18 December 2026 for all regular batches. The seat-wise timetable is on the portal under Academics > Exam Schedule.\n\nEnd-semester examinations start on 5 January 2027. Results are usually published within 10 working days, and a revaluation request can be filed within 7 days of results.",
     "fallback": "I didn't catch that. I'm a demo assistant with a fixed set of answers, so I can help with admissions, fees, exams, the library, timetable, attendance, placements, hostel and campus contacts.\n\nTry one of the suggested questions, or rephrase your question."

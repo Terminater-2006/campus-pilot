@@ -2,7 +2,7 @@ import json
 import pathlib
 from playwright.sync_api import sync_playwright
 
-URL = "https://terminater-2006.github.io/campus-pilot/?v=3"
+URL = "https://terminater-2006.github.io/campus-pilot/?v=4"
 OUT = pathlib.Path(r"C:/Users/ADITYA MANCHARE/Assignment1-Chatbot/screenshots")
 OUT.mkdir(parents=True, exist_ok=True)
 
@@ -71,7 +71,7 @@ with sync_playwright() as p:
     page.get_by_role("button", name="Admissions", exact=True).click()
     wait_ready(page)
     page.screenshot(path=str(OUT / "02-admissions.png"), full_page=False)
-    admissions = bot_texts(page)[-1]
+    admissions = bot_texts(page)
 
     new_chat(page)
     page.get_by_role("button", name="Fees", exact=True).click()
@@ -84,12 +84,12 @@ with sync_playwright() as p:
     page.get_by_role("button", name="Exams", exact=True).click()
     wait_ready(page)
     page.screenshot(path=str(OUT / "04-exams.png"), full_page=False)
-    exams = bot_texts(page)[-1]
+    exams = bot_texts(page)
 
     new_chat(page)
     send(page, "asdf qwerty zxcv")
     page.screenshot(path=str(OUT / "05-fallback.png"), full_page=False)
-    fallback = bot_texts(page)[-1]
+    fallback = bot_texts(page)
 
     mobile = browser.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2, is_mobile=True, has_touch=True)
     mpage = mobile.new_page()

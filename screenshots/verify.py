@@ -2,7 +2,7 @@ import json
 import pathlib
 from playwright.sync_api import sync_playwright
 
-URL = "https://terminater-2006.github.io/campus-pilot/?v=3"
+URL = "https://terminater-2006.github.io/campus-pilot/?v=4"
 OUT = pathlib.Path(r"C:/Users/ADITYA MANCHARE/Assignment1-Chatbot/screenshots")
 
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"

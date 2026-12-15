@@ -41,7 +41,7 @@
         }
       },
       "fees_followup": {
-        "lastBot": "Tuition is ₹1,85,000 per year for B.Tech, ₹2,40,000 for MBA, ₹1,60,000 for MCA and ₹1,95,000 for M.Tech.\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam",
+        "lastBot": "Tuition for MBA is ₹2,40,000 per year (₹4,80,000 for the two-year programme).\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam fees.\n\nA merit scholarship",
         "metrics": {
           "viewport": [
             1280,
@@ -51,7 +51,7 @@
           "overflowX": false,
           "headerBottom": 97,
           "composerTop": 781,
-          "lastBubbleBottom": 742,
+          "lastBubbleBottom": 726,
           "fonts": {
             "sans": true,
             "serif": false
@@ -59,7 +59,7 @@
         }
       },
       "fuzzy_fees": {
-        "lastBot": "Tuition is ₹1,85,000 per year for B.Tech, ₹2,40,000 for MBA, ₹1,60,000 for MCA and ₹1,95,000 for M.Tech.\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam",
+        "lastBot": "Tuition for MCA is ₹1,60,000 per year (₹3,20,000 for the two-year course).\n\nOne-time charges are ₹10,000 admission and ₹8,000 exam fees.\n\nA merit scholarship co",
         "metrics": {
           "viewport": [
             1280,

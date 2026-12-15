@@ -1,2 +1,4 @@
 screenshots/*.png
 screenshots/log.json
+screenshots/capture_run.json
+screenshots/verify_run.json
