@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Pilot — Demo Campus Assistant</title>
+  <meta name="description" content="Campus Pilot is a rule-based demo chatbot for admissions, fees, exams, library and placement queries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="chat-shell">
+    <header class="chat-header">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">CP</div>
+        <div class="brand-text">
+          <h1 class="brand-name">Campus Pilot</h1>
+          <p class="brand-sub">Greenwood Institute of Technology · demo assistant</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <span class="status"><span class="status-dot" aria-hidden="true"></span>Rule-based</span>
+        <button id="new-chat" class="ghost-btn" type="button">New chat</button>
+      </div>
+    </header>
+
+    <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Conversation"></div>
+
+    <div class="composer">
+      <div id="quick-replies" class="quick-replies" aria-label="Suggested questions"></div>
+      <form id="chat-form" class="composer-form">
+        <label class="sr-only" for="user-input">Ask Campus Pilot a question</label>
+        <textarea id="user-input" rows="1" placeholder="Type your question…" autocomplete="off"></textarea>
+        <button type="submit" id="send-btn" class="send-btn">Send</button>
+      </form>
+      <p class="composer-note">Sample data for demonstration. Not affiliated with Greenwood Institute of Technology.</p>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
